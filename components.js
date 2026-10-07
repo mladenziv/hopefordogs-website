@@ -643,7 +643,7 @@ var H4D_PAGE_SEO = {
   },
   'adoptie': {
     title: { nl: 'Buitenlandse Hond Adopteren uit Bosnië & Servië | Hope for Dogs', de: 'Rettungshund aus Europa adoptieren — aus Bosnien & Serbien | Hope for Dogs', en: 'Adopt a Rescue Dog from Europe — from Bosnia & Serbia | Hope for Dogs' },
-    desc: { nl: 'Een buitenlandse straathond uit Bosnië of Servië adopteren? Ontdek het proces, de kosten (€230 + €200 transport) en hoe wij alles regelen. Bekijk onze honden.', de: 'Einen Straßenhund aus dem Ausland (Bosnien/Serbien) adoptieren? Ablauf, Kosten (230 € + 200 € Transport) und wie wir alles organisieren. Entdecke unsere Hunde.', en: 'Adopt a foreign street dog from Bosnia or Serbia? Discover the process, the costs (€230 + €200 transport) and how we arrange everything. Browse our dogs.' }
+    desc: { nl: 'Een buitenlandse straathond uit Bosnië of Servië adopteren? Ontdek het proces, de kosten (€230 + €230 transport) en hoe wij alles regelen. Bekijk onze honden.', de: 'Einen Straßenhund aus dem Ausland (Bosnien/Serbien) adoptieren? Ablauf, Kosten (230 € + 230 € Transport) und wie wir alles organisieren. Entdecke unsere Hunde.', en: 'Adopt a foreign street dog from Bosnia or Serbia? Discover the process, the costs (€230 + €230 transport) and how we arrange everything. Browse our dogs.' }
   },
   'ervaringen': {
     title: { nl: 'Adoptieverhalen — Ervaringen van Adoptanten | Hope for Dogs', de: 'Adoptionsgeschichten — Erfahrungen von Adoptanten | Hope for Dogs', en: 'Adoption Stories — Experiences from Adopters | Hope for Dogs' },

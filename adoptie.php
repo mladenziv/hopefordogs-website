@@ -15,9 +15,9 @@ $TITLES = [
     'en' => 'Adopt a Rescue Dog from Europe — from Bosnia & Serbia | Hope for Dogs',
 ];
 $DESCS = [
-    'nl' => 'Een buitenlandse straathond uit Bosnië of Servië adopteren? Ontdek het proces, de kosten (€230 + €200 transport) en hoe wij alles regelen. Bekijk onze honden.',
-    'de' => 'Einen Straßenhund aus dem Ausland (Bosnien/Serbien) adoptieren? Ablauf, Kosten (230 € + 200 € Transport) und wie wir alles organisieren. Entdecke unsere Hunde.',
-    'en' => 'Adopt a foreign street dog from Bosnia or Serbia? Discover the process, the costs (€230 + €200 transport) and how we arrange everything. Browse our dogs.',
+    'nl' => 'Een buitenlandse straathond uit Bosnië of Servië adopteren? Ontdek het proces, de kosten (€230 + €230 transport) en hoe wij alles regelen. Bekijk onze honden.',
+    'de' => 'Einen Straßenhund aus dem Ausland (Bosnien/Serbien) adoptieren? Ablauf, Kosten (230 € + 230 € Transport) und wie wir alles organisieren. Entdecke unsere Hunde.',
+    'en' => 'Adopt a foreign street dog from Bosnia or Serbia? Discover the process, the costs (€230 + €230 transport) and how we arrange everything. Browse our dogs.',
 ];
 
 try {
@@ -33,14 +33,14 @@ try {
     $html = str_replace('<title>Buitenlandse Hond Adopteren uit Bosnië & Servië | Hope for Dogs</title>',
         '<title>' . ssr_h($title) . '</title>', $html);
     $html = str_replace(
-        '<meta name="description" content="Een buitenlandse straathond uit Bosnië of Servië adopteren? Ontdek het proces, de kosten (€230 + €200 transport) en hoe wij alles regelen. Bekijk onze honden.">',
+        '<meta name="description" content="Een buitenlandse straathond uit Bosnië of Servië adopteren? Ontdek het proces, de kosten (€230 + €230 transport) en hoe wij alles regelen. Bekijk onze honden.">',
         '<meta name="description" content="' . ssr_h($desc) . '">', $html);
     $html = str_replace('<link rel="canonical" href="https://www.hopefordogseurope.com/buitenlandse-hond-adopteren">',
         '<link rel="canonical" href="' . ssr_h($canonical) . '">', $html);
     $html = str_replace('<meta property="og:title" content="Buitenlandse Hond Adopteren uit Bosnië & Servië | Hope for Dogs">',
         '<meta property="og:title" content="' . ssr_h($title) . '">', $html);
     $html = str_replace(
-        '<meta property="og:description" content="Een buitenlandse straathond uit Bosnië of Servië adopteren? Ontdek het proces, de kosten (€230 + €200 transport) en hoe wij alles regelen. Bekijk onze honden.">',
+        '<meta property="og:description" content="Een buitenlandse straathond uit Bosnië of Servië adopteren? Ontdek het proces, de kosten (€230 + €230 transport) en hoe wij alles regelen. Bekijk onze honden.">',
         '<meta property="og:description" content="' . ssr_h($desc) . '">', $html);
     $html = str_replace('<meta property="og:url" content="https://www.hopefordogseurope.com/buitenlandse-hond-adopteren">',
         '<meta property="og:url" content="' . ssr_h($canonical) . '">', $html);
