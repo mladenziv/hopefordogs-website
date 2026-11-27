@@ -2038,9 +2038,16 @@
                         };
                     });
 
-                    allDogs = allDocsRaw.filter(
+                    // Reserved dogs (status 'in_gesprek') go after the available
+                    // ones, keeping the admin sort order within each group.
+                    const isReserved = (d) =>
+                        d.status === "in_gesprek" || d.status === "gereserveerd";
+                    const notAdopted = allDocsRaw.filter(
                         (d) => d.status !== "geadopteerd",
                     );
+                    allDogs = notAdopted
+                        .filter((d) => !isReserved(d))
+                        .concat(notAdopted.filter(isReserved));
                     adoptedDogs = allDocsRaw.filter(
                         (d) => d.status === "geadopteerd",
                     );
